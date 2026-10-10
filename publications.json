@@ -1,0 +1,168 @@
+{
+  "repository": "dlevinson/published-papers",
+  "preparedAt": "2026-10-10T05:39:41.649693+00:00",
+  "publications": [
+    {
+      "title": "Planning for Place and Plexus: Metropolitan Land Use and Transport",
+      "year": 2008,
+      "type": "Book",
+      "doi": "10.4324/9780203935392",
+      "version": "2008 first edition; e-library edition dated 2007; not the 2018 second edition",
+      "path": "books/2008-planning-for-place-and-plexus-first-edition.pdf",
+      "bytes": 2637726,
+      "sha256": "ca70c467239d10adbd533f0edd72a9945d972eedd391459c3d918cebc92d4587",
+      "pdfPages": 349,
+      "sourceUrl": "https://ndl.ethernet.edu.et/handle/123456789/11517",
+      "sourcePdfPages": null
+    },
+    {
+      "title": "Evolving Transportation Networks",
+      "year": 2011,
+      "type": "Book",
+      "doi": "10.1007/978-1-4419-9804-0",
+      "version": "2011 Springer book PDF; all 17 chapters, mathematical appendix and references present; no claim of byte identity to a current publisher export",
+      "path": "books/2011-evolving-transportation-networks.pdf",
+      "bytes": 8472928,
+      "sha256": "71c1153c09acfba91db8678d15dd7193705788e6941f754ed122a458f992e3fa",
+      "pdfPages": 282,
+      "sourceUrl": "https://ndl.ethernet.edu.et/handle/123456789/12688",
+      "sourcePdfPages": null
+    },
+    {
+      "title": "Skyways in Minneapolis",
+      "year": 2011,
+      "type": "Book chapter",
+      "doi": "10.1007/978-1-4419-9804-0_4",
+      "version": "Chapter 4 of Evolving Transportation Networks; exact chapter pages, extracted without rewriting.",
+      "path": "chapters/2011-skyways-in-minneapolis.pdf",
+      "bytes": 683752,
+      "sha256": "40ffc4f92d93a6b504ed2c6024931c1698b838edb349fe9f2fe8429decd60f26",
+      "pdfPages": 11,
+      "sourceUrl": "https://ndl.ethernet.edu.et/handle/123456789/12688",
+      "sourcePdfPages": [
+        46,
+        56
+      ]
+    },
+    {
+      "title": "A Charter for Humane & Equitable Streets: A statement of principles, goals, and tactics to realize the promise of ethically livable streets with empathy, equity, and justice",
+      "year": 2021,
+      "type": "Book chapter",
+      "doi": "10.1016/B978-0-12-816028-2.00018-6",
+      "version": "Chapter 18 of Livable Streets 2.0, printed pages 307-333; extracted without rewriting.",
+      "path": "chapters/2021-charter-humane-equitable-streets.pdf",
+      "bytes": 1587241,
+      "sha256": "c071a06f03b6d1eb5eeac40489414b438451a9e08f445542a3df327e8a8e2bce",
+      "pdfPages": 27,
+      "sourceUrl": null,
+      "sourcePdfPages": [
+        354,
+        380
+      ]
+    },
+    {
+      "title": "Network Reliability in Practice: Selected Papers from the Fourth International Symposium on Transportation Network Reliability",
+      "year": 2012,
+      "type": "Edited book",
+      "doi": "10.1007/978-1-4614-0947-2",
+      "version": "Complete local book PDF; 14 chapters and final references through printed page 259; blank pages may be omitted.",
+      "path": "books/2012-network-reliability-in-practice.pdf",
+      "bytes": 3880451,
+      "sha256": "8241a4aacb87b28b928c40358fab7a6dfd1da7effd3f928971d83df69cfecda9",
+      "pdfPages": 262,
+      "sourceUrl": null,
+      "sourcePdfPages": null
+    },
+    {
+      "title": "The relation of visual perception of speed limits and the implementation of cycle lanes - a cross-country comparison",
+      "year": 2022,
+      "type": "Journal article",
+      "doi": "10.1016/j.aap.2022.106722",
+      "version": "Published article.",
+      "path": "articles/2022-visual-perception-speed-limits-cycle-lanes.pdf",
+      "bytes": 7336921,
+      "sha256": "6986d53bf2194dbf0986dbd8bf97252ce2944ee3ed39159ece3f017a41d0c425",
+      "pdfPages": 12,
+      "sourceUrl": null,
+      "sourcePdfPages": null
+    },
+    {
+      "title": "Equilibrium or imbalance? Rail Transit and Land Use Mix in Station Areas",
+      "year": 2023,
+      "type": "Journal article",
+      "doi": "10.1007/s11116-022-10314-8",
+      "version": "Published article; first published online in 2022, journal issue in 2023.",
+      "path": "articles/2023-rail-transit-land-use-mix.pdf",
+      "bytes": 1908854,
+      "sha256": "2012129b31466266dd4f74271b02d3d68510b548cb4e8fd45c41901be9469449",
+      "pdfPages": 19,
+      "sourceUrl": null,
+      "sourcePdfPages": null
+    },
+    {
+      "title": "High-speed rail impacts on intercity accessibility: A multi-modal, multi-scalar networking approach",
+      "year": 2025,
+      "type": "Journal article",
+      "doi": "10.1016/j.trc.2025.105006",
+      "version": "Published article.",
+      "path": "articles/2025-high-speed-rail-intercity-accessibility.pdf",
+      "bytes": 6705314,
+      "sha256": "1c9749e8e1c9eab6dc5df1da52fedccd9a764ae2c93f65a1ac97277954af3728",
+      "pdfPages": 24,
+      "sourceUrl": null,
+      "sourcePdfPages": null
+    },
+    {
+      "title": "Intentional travel group and social network: Identification and dynamics during a pandemic",
+      "year": 2025,
+      "type": "Journal article",
+      "doi": "10.1177/23998083241271453",
+      "version": "Published article; online in 2024, volume 52(4), pages 823-840 in 2025.",
+      "path": "articles/2025-intentional-travel-group-social-network.pdf",
+      "bytes": 1359248,
+      "sha256": "e250407cd5fb2c0db62005f39e1054745a5b6231ba0881e975f9a5f78f99df54",
+      "pdfPages": 18,
+      "sourceUrl": null,
+      "sourcePdfPages": null
+    },
+    {
+      "title": "A stochastic queueing model for travel time reliability with spatial density heterogeneity",
+      "year": 2026,
+      "type": "Journal article",
+      "doi": "10.1016/j.trb.2026.103544",
+      "version": "Published article; later version of the 2022 queueing-theory working paper (SSRN 10.2139/ssrn.4272509).",
+      "path": "articles/2026-stochastic-queueing-travel-time-reliability.pdf",
+      "bytes": 11965281,
+      "sha256": "8a20ff35cc0951b9b8d8e407b16a2e131f45dd8f6131e7602b29041e6eed7a06",
+      "pdfPages": 31,
+      "sourceUrl": null,
+      "sourcePdfPages": null
+    },
+    {
+      "title": "The Physics of Traffic Congestion and Road Pricing in Transportation Planning",
+      "year": 2010,
+      "type": "Presentation",
+      "doi": null,
+      "version": "Original APS presentation slides, 16 March 2010.",
+      "path": "presentations/2010-physics-traffic-congestion-road-pricing.pdf",
+      "bytes": 2178846,
+      "sha256": "5e74cb4bae65934c98aef59fbec16be1725073fa5837f74d812e1ce898968aad",
+      "pdfPages": 43,
+      "sourceUrl": null,
+      "sourcePdfPages": null
+    },
+    {
+      "title": "Metropolitan Travel Survey Archive - Final Report to Bureau of Transportation Statistics",
+      "year": 2004,
+      "type": "Report",
+      "doi": null,
+      "version": "Final report to the Bureau of Transportation Statistics, 31 August 2004.",
+      "path": "reports/2004-metropolitan-travel-survey-archive.pdf",
+      "bytes": 1321107,
+      "sha256": "e484f855e69762072c97c5c8f0373b25a056d3414652acba0cae5f81eb3348c7",
+      "pdfPages": 35,
+      "sourceUrl": null,
+      "sourcePdfPages": null
+    }
+  ]
+}
